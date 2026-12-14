@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZEPETO RARE VAULT • Toko Item Rare & Limited ZEPETO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <!-- Live Ticker -->
+  <div class="top-ticker">
+    ⚡ INSTANT GIFT VIA ZEPETO ID • <span>100% LEGAL & ANTI-BANNED</span> • STOK ITEM RARE TERBATAS SETIAP HARI ⚡
+  </div>
+
+  <!-- Navbar -->
+  <header class="site">
+    <div class="container">
+      <div class="brand">
+        <div class="logo">👑</div>
+        <div>
+          <h1>ZEPETO<span class="accent">VAULT</span></h1>
+          <small>RARE • MYTHIC • LIMITED ITEMS</small>
+        </div>
+      </div>
+
+      <nav class="main">
+        <a href="#kategori">Kategori</a>
+        <a href="#produk">Katalog Rare</a>
+        <a href="#cara">Cara Order</a>
+        <a href="#faq">FAQ</a>
+        <button class="cart-trigger" onclick="openCheckout()">
+          🛒 Vault Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="https://t.me/Userzepeto77" target="_blank" class="tg-btn">Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <div class="hero-badge">✦ OFFICIAL ZEPETO RARE ITEM MARKETPLACE</div>
+        <h2>UNLOCK MYTHIC &amp; RARE ZEPETO GEAR</h2>
+        <p>Koleksi outfit limited edition, sayap legendary, mahkota event lawas, dan efek eksklusif untuk bikin avatar ZEPETO kamu tampil paling sultan di setiap room.</p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-gold">🔥 Jelajahi Item Rare</a>
+          <a href="https://t.me/Userzepeto77" target="_blank" class="btn btn-purple">💬 Request Wishlist</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>1.200+</strong>
+            <span>Item Terkirim</span>
+          </div>
+          <div class="stat-item">
+            <strong>5 MENIT</strong>
+            <span>Proses Gift Cepat</span>
+          </div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Safe &amp; Trusted</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="images/hero.svg" alt="ZEPETO Rare Vault Showcase">
+      </div>
+    </div>
+  </section>
+
+  <!-- Kategori Section -->
+  <section class="section" id="kategori">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// VAULT CLASSIFICATIONS</span>
+        <h2>Kategori Item Rare</h2>
+        <p class="subtitle">Klik kategori untuk memfilter koleksi item langka</p>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="cat-card" onclick="filterByCategory('outfit')">
+          <div class="icon">👘</div>
+          <h3>Rare Outfit</h3>
+          <p>Set kostum limited &amp; event lawas yang sudah dihapus dari toko.</p>
+        </div>
+        <div class="cat-card" onclick="filterByCategory('aksesoris')">
+          <div class="icon">👑</div>
+          <h3>Mythic Wings &amp; Halo</h3>
+          <p>Sayap naga, mahkota gerhana, dan aksesoris kepala ultra-rare.</p>
+        </div>
+        <div class="cat-card" onclick="filterByCategory('efek')">
+          <div class="icon">⚔️</div>
+          <h3>Aura &amp; Weapon FX</h3>
+          <p>Pedang katana, partikel bercahaya, dan efek animasi khusus.</p>
+        </div>
+        <div class="cat-card" onclick="filterByCategory('bundle')">
+          <div class="icon">💎</div>
+          <h3>Sultan Bundle &amp; VIP</h3>
+          <p>Paket lengkap hemat + akses prioritas request item wishlist.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog Produk -->
+  <section class="section" id="produk">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// LIMITED INVENTORY</span>
+        <h2>Katalog Item Rare ZEPETO</h2>
+        <p class="subtitle">Pilih item favoritmu, masukkan keranjang, atau langsung order instan</p>
+      </div>
+
+      <!-- Filter & Search -->
+      <div class="catalog-controls">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">Semua Item</button>
+          <button class="filter-btn" data-filter="outfit">Outfit</button>
+          <button class="filter-btn" data-filter="aksesoris">Wings &amp; Aksesoris</button>
+          <button class="filter-btn" data-filter="efek">Aura &amp; FX</button>
+          <button class="filter-btn" data-filter="bundle">Bundle &amp; VIP</button>
+        </div>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="🔍 Cari nama item / Mythic / kode...">
+        </div>
+      </div>
+
+      <!-- Grid Produk (Diisi otomatis oleh js/app.js) -->
+      <div class="grid grid-4" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Cara Order -->
+  <section class="section" id="cara">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// HOW TO CLAIM</span>
+        <h2>Cara Order Item Rare</h2>
+        <p class="subtitle">Cukup masukkan ZEPETO ID / Code, tanpa perlu login akun!</p>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>Pilih Item Rare</h3>
+          <p>Klik <strong>Order Cepat</strong> atau tambahkan beberapa item ke Vault Cart.</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>Isi ZEPETO ID</h3>
+          <p>Masukkan ZEPETO ID / Code kamu pada form checkout sebelum kirim ke Telegram.</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>Selesaikan Payment</h3>
+          <p>Bayar via QRIS, DANA, GoPay, OVO, atau Transfer Bank ke admin @Userzepeto77.</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>Terima Gift Box</h3>
+          <p>Item langsung dikirim via fitur Gift ZEPETO dalam 1–5 menit!</p>
+        </div>
+      </div>
+
+      <div class="info-box" style="text-align:center;margin-top:36px;">
+        <span class="section-tag">// SUPPORTED PAYMENT GATEWAYS</span>
+        <h3 style="color:#fff;font-size:18px;margin-top:4px;">Metode Pembayaran Lengkap</h3>
+        <div class="pay-badges">
+          <span class="pay-pill">QRIS ALL PAYMENT</span>
+          <span class="pay-pill">DANA</span>
+          <span class="pay-pill">GOPAY</span>
+          <span class="pay-pill">OVO</span>
+          <span class="pay-pill">SHOPEEPAY</span>
+          <span class="pay-pill">BCA / SEABANK</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// PLAYER INTEL</span>
+        <h2>Pertanyaan Umum (FAQ)</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="step" style="text-align:left;">
+          <h3 style="color:var(--gold);margin-bottom:8px;">❓ Apakah perlu password akun?</h3>
+          <p>Tidak sama sekali! Pengiriman 100% menggunakan sistem resmi <strong>Send Gift</strong> ZEPETO, cukup kirimkan ZEPETO ID / Friend Code kamu.</p>
+        </div>
+        <div class="step" style="text-align:left;">
+          <h3 style="color:var(--gold);margin-bottom:8px;">⏳ Berapa lama item masuk?</h3>
+          <p>Saat admin online, gift dikirim dalam <strong>1–5 menit</strong> setelah bukti pembayaran dikonfirmasi di Telegram.</p>
+        </div>
+        <div class="step" style="text-align:left;">
+          <h3 style="color:var(--gold);margin-bottom:8px;">🎯 Bisa request item di luar katalog?</h3>
+          <p>Bisa! Klik tombol <strong>Request Wishlist</strong> dan kirim screenshot item ZEPETO yang kamu incar ke @Userzepeto77.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site">
+    <div class="container">
+      <div class="brand-foot">👑 ZEPETO VAULT • RARE ITEM STORE</div>
+      <p>&copy; <span id="yr"></span> ZEPETO Vault Indonesia. All rights reserved.</p>
+      <p style="margin-top:8px;font-family:var(--font-mono);font-size:12px;">
+        Official Admin Telegram: <a href="https://t.me/Userzepeto77" target="_blank">@Userzepeto77</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>🛒 VAULT CHECKOUT</h3>
+        <button class="close-modal" onclick="closeCheckout()">&times;</button>
+      </div>
+
+      <div class="cart-list" id="cartItemsList"></div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;padding:10px;background:#07050c;border-radius:8px;border:1px solid var(--border);">
+        <span class="mono" style="font-size:13px;color:var(--muted);">TOTAL BAYAR:</span>
+        <strong class="font-gamer" id="cartTotal" style="color:var(--gold);font-size:19px;">Rp 0</strong>
+      </div>
+
+      <form onsubmit="submitOrderToTelegram(event)">
+        <div class="form-group">
+          <label>ZEPETO ID / FRIEND CODE (WAJIB)</label>
+          <input type="text" id="zepetoIdInput" placeholder="Contoh: @username / ABC123" required>
+        </div>
+        <div class="form-group">
+          <label>METODE PEMBAYARAN</label>
+          <select id="paymentSelect">
+            <option value="QRIS">QRIS (Semua E-Wallet &amp; M-Banking)</option>
+            <option value="DANA">DANA</option>
+            <option value="GoPay">GoPay</option>
+            <option value="OVO">OVO</option>
+            <option value="Transfer Bank">Transfer Bank (BCA / SeaBank)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">⚡ Lanjut Order ke Telegram</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

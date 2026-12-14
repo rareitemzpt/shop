@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#09070e"/>
+      <stop offset="100%" stop-color="#050408"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#a855f7" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect width="600" height="360" fill="url(#grid)"/>
+  <!-- HUD Corner Brackets -->
+  <path d="M 24 54 L 24 24 L 64 24" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M 576 54 L 576 24 L 536 24" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M 24 306 L 24 336 L 64 336" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M 576 306 L 576 336 L 536 336" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <!-- Hex / Diamond Emblem -->
+  <polygon points="300,68 345,113 300,158 255,113" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  <polygon points="300,82 331,113 300,144 269,113" fill="#a855f7" fill-opacity="0.35" stroke="#a855f7" stroke-width="1.5"/>
+  <circle cx="300" cy="113" r="6" fill="url(#gold)"/>
+  <!-- Title & Sub -->
+  <text x="300" y="218" font-size="26" fill="#ffffff" text-anchor="middle" font-family="'Orbitron', 'Segoe UI', sans-serif" font-weight="900" letter-spacing="3">ZEPETO RARE VAULT</text>
+  <line x1="160" y1="236" x2="440" y2="236" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <text x="300" y="264" font-size="14" fill="url(#gold)" text-anchor="middle" font-family="'Rajdhani', 'Segoe UI', sans-serif" font-weight="700" letter-spacing="4">MYTHIC & LIMITED EDITION</text>
+</svg>
